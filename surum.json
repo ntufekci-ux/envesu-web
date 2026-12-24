@@ -1,11 +1,11 @@
 {
- "surum": "2026.12.24-1",
- "olusturma": "2026-12-24T13:41:53",
+ "surum": "2026.12.24-2",
+ "olusturma": "2026-12-24T14:14:53",
  "paketler": [
   {
    "ad": "envesu-cekirdek.zip",
-   "sha256": "192134d65c50528b8f797602a5954d5c556a12dacdc6021d8930ee15d7e1df64",
-   "boyut": 3847349,
+   "sha256": "576511333814e34a8c85acf6e9e5300ddf318908c6d65de57c685c9fd445fc6c",
+   "boyut": 3847328,
    "dosya": 642
   },
   {
