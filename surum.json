@@ -1,11 +1,11 @@
 {
- "surum": "2026.12.24-2",
- "olusturma": "2026-12-24T14:14:53",
+ "surum": "2026.12.25-1",
+ "olusturma": "2026-12-25T10:27:53",
  "paketler": [
   {
    "ad": "envesu-cekirdek.zip",
-   "sha256": "576511333814e34a8c85acf6e9e5300ddf318908c6d65de57c685c9fd445fc6c",
-   "boyut": 3847328,
+   "sha256": "3fd5e00684873e49a277cf32bbc4f336b6ba10e8a43500c82aff3c7efd834aaa",
+   "boyut": 3849384,
    "dosya": 642
   },
   {
@@ -22,9 +22,9 @@
   },
   {
    "ad": "envesu-img.zip",
-   "sha256": "5371b104b8864e5ee75deb7e0f76a0c78371293b742247c1f4cda7e06a3dd689",
-   "boyut": 79659605,
-   "dosya": 468
+   "sha256": "16870be77d0994d2266361b5facf41aeebf130a1691451e5f80f98260faeb56f",
+   "boyut": 86305718,
+   "dosya": 496
   },
   {
    "ad": "envesu-media.zip",
